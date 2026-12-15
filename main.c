@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-   printf("Hello, Git!\n");
-   printf("Second version: file modified. \n")
-   return 0;
+    printf("Hello from branch1!\n");
+    printf("Branch1: new feature added.\n");
+    return 0;
 }
