@@ -2,6 +2,6 @@
 
 int main() {
     printf("Hello from master!\n");
-    printf("Master: stable branch update.\n");
+    printf("Branch1: new feature added.\n");
     return 0;
 }
